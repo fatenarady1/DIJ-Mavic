@@ -1,0 +1,487 @@
+@import url('./all.min.css');
+
+* {
+
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    /* font-size: ; */
+    line-height:1.75;
+    color: #333;
+}
+
+a, span {
+
+    display: inline-block;
+
+}
+
+a {
+
+    text-decoration: none;
+}
+
+.container {
+    
+        width:90%;
+        max-width:1200px;
+        margin:auto;
+    
+}
+
+header  {
+ padding: 16px  24px;
+ position: fixed;
+ top:0;
+ left: 0 ;
+ background-color: #F5F3FF;
+ width: 100%;
+ border-bottom: 1px solid #ddd6fe;
+ z-index: 999;
+}
+
+
+header .container .row {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+header .container .row .logo {
+
+    display: flex;
+    align-items: center;
+}
+
+
+header .container .row .logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    margin:0 8px 0 0;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #8E51FF;
+}
+
+
+
+header .container .row .logo span {
+
+    font-size: 24px;
+}
+
+header .container .row .logo a svg {
+
+    width: 22.5px;
+    height: 18px;
+    color: #FFFFFF;
+}
+
+header .container .row .logo span {
+
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+header .container .row .header-links ul{
+
+    display: flex;
+    list-style: none;
+    
+}
+
+
+header .container .row .header-links ul li a {
+
+    color: #333333;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 0 48px 0 0 ;
+    position: relative;
+}
+
+
+header .container .row .header-links ul li a::after {
+
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: #8E51FF;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    transform: scaleX(0);
+     transform-origin: left;
+    transition: transform 0.3s ease;
+   
+}
+
+
+header .container .row .header-links ul li:hover a::after{
+    
+  transform: scaleX(1);
+    
+}
+
+
+
+
+/* main section */
+
+.main-section {
+
+    padding: 176px 0 96px;
+}
+
+
+
+.main-section .container{
+
+    display: flex;
+    gap: 4rem;
+
+    
+}
+
+.main-section .container .img {
+
+    
+    border-radius: 1.5rem;
+   
+    position: relative;
+    flex: 1;
+
+}
+
+
+.main-section .container .img img {
+    padding: 20px;
+    border-radius: 2rem;
+    border: 2px solid #DAD2D4;
+    width: 100%;
+    object-fit:cover;
+}
+
+
+.main-section .container .img::after{
+
+    content: "-12% OFF";
+    border-radius: 9999px;
+    position: absolute;
+    color: #FFFFFF;
+    background-color: #8E51FF;
+    top: 2.5rem;
+    left: 2.5rem;
+    padding: 4px 12px;
+    font-weight: bold;
+}
+
+
+.main-section .container .product-information {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.main-section .container .product-information .info{
+
+    display: flex;
+    gap: 12px ;
+    margin: 0 0 16px;
+}
+
+.main-section .container .product-information .info span{
+
+    background-color: #8E51FF;
+    font-size: 14px;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 9999px;
+    padding: 4px 12px;
+}
+
+
+.main-section .container .product-information h1 {
+
+    font-size: 48px;
+    margin: 0 0 16px;
+    line-height: 1.2;
+    margin: 0 0 16px;
+
+}
+
+.main-section .container .product-information h1  span {
+
+    color: #8E51FF;
+}
+
+.main-section .container .product-information p {
+
+    font-size: 20px;
+    color: #333;
+    line-height: 33px;
+    margin: 0 0 16px;
+    
+
+}
+
+
+.main-section .container .product-information .pricing {
+   margin: 0 0 16px;
+}
+
+.main-section .container .product-information .pricing .prices {
+
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 0 0 16px;
+}
+
+
+
+
+
+.main-section .container .product-information .pricing .prices .offer {
+
+    font-size: 36px;
+    font-weight: bold;
+
+}
+
+
+
+.main-section .container .product-information .pricing .prices .price-before {
+
+   font-size: 24px; 
+}
+
+
+
+
+.main-section .container .product-information .pricing .prices  .saving {
+
+    font-size: 14px;
+    padding: 4px 12px;
+    color: oklch(57.7% .245 27.325);
+    background-color: oklch(93.6% .032 17.717);
+    border-radius: 9999px;
+    font-weight: 700;
+}
+
+
+
+.main-section .container .product-information .pricing p {
+
+    font-size: 16px;
+    line-height: 24px;
+    margin: 0 0 32px;
+}
+
+
+.main-section .container .product-information .quantity-addToCart .btn {
+
+   width: 100%;
+   border-radius: 9999px;
+   padding: 16px 32px;
+   transition: transform 0.3s ease;
+}
+
+
+.main-section .container .product-information .quantity-addToCart .btn:hover{
+    transform: scale(1.03);
+} 
+
+
+.main-section .container .product-information .quantity-addToCart #btn1 {
+    
+   
+    background-color: #8E51FF;
+    color: #FFFFFF;
+    border: none;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+
+
+.main-section .container .product-information .quantity-addToCart #btn2 {
+    
+    background-color: transparent;
+    color: #333;
+    border: solid 2px #DAD2D4; 
+    font-weight: 600;
+    font-size: 18px;
+  
+}
+
+
+/* second section */
+
+.comparing-table {
+
+    background-color: #F7F5FF;
+    padding: 80px 0;
+    margin-bottom: 64px;
+}
+
+
+
+.comparing-table .text-group {
+
+    text-align: center;
+    margin: 0 0 64px;
+}
+
+
+
+.comparing-table .text-group h2{
+
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+
+.comparing-table .text-group h2 span{
+    color: #8E51FF;
+}
+
+
+.comparing-table .text-group p {
+
+    font-size: 20px;
+    line-height: 28px;
+    color: #333;
+
+
+}
+
+
+
+.comparing-table .container table{
+
+    background-color: #FFFFFF;
+    width: 100%;
+    border-radius: 1.5rem;
+    padding: 32px;
+    border: 2px solid #D1D5DC;
+
+}
+
+
+.comparing-table .container table th{
+
+    padding: 24px 16px;
+}
+
+.comparing-table .container table thead th div {
+
+    display: flex;
+    flex-direction: column;
+    
+
+     
+}
+
+.comparing-table .container table thead th span:nth-child(2){
+
+    font-size: 14px;
+    color: #6a7282;
+    font-weight: 700;
+
+}
+
+
+
+.comparing-table .container table thead th:nth-child(2) span:nth-child(2){
+    color: #8E51FF;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+table thead th:nth-child(2){
+
+    color: #8E51FF;
+}
+
+table td {
+
+    padding: 16px;
+}
+
+
+table th:nth-child(2),
+table td:nth-child(2){
+
+    background-color: #EDE9FE;
+}
+
+table thead th:nth-child(2) {
+
+    border-radius: 12px 12px 0 0 ;
+}
+
+
+table tfoot th:nth-child(2) {
+
+    border-radius: 0 0 12px 12px;
+}
+
+
+table  td, table thead th
+{
+    border-bottom: 2px solid #DADEE3;
+  }
+
+  
+  .comparing-table .container .winner-content div .fa-trophy {
+
+    color : #00a63e;
+    margin: 0 12px 0 0;
+  }
+
+  .comparing-table .container .winner-content {
+
+    display: flex;
+    justify-content: center;
+    padding: 16px 32px;
+    text-align: start;
+    background-color: #ffffff;
+    width: fit-content;
+  }
+
+  .comparing-table .container .winner-content .text-group h3 {
+
+    font-size: 18px;
+    color: #00a63e;
+    line-height: 28px;
+    font-weight: 700;
+    text-align: start;
+  }
+
+  
+  .comparing-table .container .winner-content .text-group p{
+
+    font-size: 14px;
+    color: #00a63e;
+    line-height: 20px;
+    font-weight: 400;
+    text-align: start;
+  }
